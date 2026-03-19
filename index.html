@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro-Login</title>
+</head>
+<body>
+    <h2>Crear cuenta:</h2>
+        <form>
+            <input type="text" placeholder="Ingresar nombre:" id="nom"><br>
+            <input type="text" placeholder="Ingresar email:" id="email"><br>
+        </form>
+            <button type="button" id="btn">Registrarse</button>
+
+
+<script>
+
+    let nom = document.getElementById("nom");
+    let email = document.getElementById("email");
+    let btn = document.getElementById("btn");
+
+
+    btn.addEventListener("click",()=>{
+        if(nom.value.trim()===""){
+            return alert("Dato requerido...")
+        }else if(email.value.trim()===""){
+            return alert("Email requerido...")
+        }
+
+
+    })
+
+
+</script>    
+
+</body>
+</html>
